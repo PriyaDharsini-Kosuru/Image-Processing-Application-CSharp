@@ -7,6 +7,7 @@ This project is an image processing application developed as part of an academic
 The application supports loading and saving images in the .pnm format family and provides a wide range of filters and transformations for image analysis and enhancement.
 
 🚀 Features
+
 🔹 Filtering & Convolution
 
 Custom convolution matrix
@@ -118,10 +119,6 @@ C#
 .NET Framework
 
 Git (Version Control)
-
-📖 Note
-
-This project was used to understand and explore fundamental image processing concepts and algorithms, focusing on their implementation and practical usage.
 
 🔗 Future Improvements
 
