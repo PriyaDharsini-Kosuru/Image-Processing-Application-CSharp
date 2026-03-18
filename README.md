@@ -1,4 +1,5 @@
 Image Processing Application (C#)
+
 📌 Overview
 
 This project is an image processing application developed as part of an academic course. It focuses on implementing classical image processing techniques using mathematical and algorithmic approaches.
